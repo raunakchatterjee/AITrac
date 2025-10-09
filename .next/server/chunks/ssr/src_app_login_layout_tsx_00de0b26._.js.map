@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/HACKATHON/kochi-rail/AITrac/src/app/login/layout.tsx"],"sourcesContent":["import { ReactNode } from \"react\";\r\n\r\nexport default function LoginLayout({ children }: { children: ReactNode }) {\r\n  return (\r\n    <div className=\"min-h-screen bg-darkbg flex items-center justify-center\">\r\n      {children}\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;;AAEe,SAAS,YAAY,EAAE,QAAQ,EAA2B;IACvE,qBACE,8OAAC;QAAI,WAAU;kBACZ;;;;;;AAGP","debugId":null}}]
+}

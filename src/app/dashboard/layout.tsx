@@ -22,10 +22,10 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
   return (
     <div className="flex">
-      <Sidebar /> {/* Fixed sidebar */}
-      <div className="flex-1 flex flex-col min-h-screen">
+      <Sidebar /> {/* Fixed sidebar (becomes topbar on mobile) */}
+      <div className="flex-1 flex flex-col min-h-screen pt-16 sm:pt-0">
         <TopBar /> {/* Topbar */}
-        <main className="flex-1 p-6 ">{children}</main> {/* Avoid overlap with fixed sidebar */}
+        <main className="flex-1 p-6 ">{children}</main> {/* Avoid overlap with fixed sidebar on mobile via padding */}
       </div>
     </div>
   );
