@@ -1,0 +1,9 @@
+{
+  "/dashboard/audit/page": "app/dashboard/audit/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/simulator/page": "app/dashboard/simulator/page.js",
+  "/dashboard/stabling/page": "app/dashboard/stabling/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js"
+}
